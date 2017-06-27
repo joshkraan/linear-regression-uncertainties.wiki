@@ -1,1 +1,1 @@
-Welcome to the linear-regression-uncertainties wiki!
+Welcome to the linear-regression-uncertainties wiki! This wiki is a work in progress. See [the web version usage page](wiki/Web-Version-Usage) for help with the web version. Documentation about the methods behind the program will likely come in the future.
