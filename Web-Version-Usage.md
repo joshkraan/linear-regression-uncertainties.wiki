@@ -1,3 +1,10 @@
+# Basic Usage
+
+
+
+
+
+
 # File Formatting
 
 Files should be created in any spreadsheet software and exported to CSV file format. Files should be formatted as the example table shown below.
