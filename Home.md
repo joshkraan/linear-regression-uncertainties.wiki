@@ -1,10 +1,10 @@
 # Basic Usage
 
-To use this program, you must first have a CSV file with your data in it. See the [File Formatting](#File-Formatting) section for help creating this file.
+To use this program, you must first have a CSV file with your data in it. See the [File Formatting](#file-formatting) section for help creating this file.
 
 Once you have created a CSV file, go to the "Data File" box, click Browse, and find your CSV data file. Your data should now show up in the "Data Table" box. Verify that your data is correct and check the "Header Row" box in the "Data File" section if your data has column headings. Once your data is good, click "Graph Data" in the "Data File" box.
 
-In the Graph section, you should see a graph of your data. In the settings box change the graph title, axis titles, and axis units to your liking. For help with symbol formattings see the [Symbol Formatting](#Symbol-Formatting) section. Next, click "Calculate Fit", and fit lines and an equation box should appear on the graph. Once everything looks good, hit "Download" to download your graph.
+In the Graph section, you should see a graph of your data. In the settings box change the graph title, axis titles, and axis units to your liking. For help with symbol formattings see the [Symbol Usage](#symbol-usage) section. Next, click "Calculate Fit", and fit lines and an equation box should appear on the graph. Once everything looks good, hit "Download" to download your graph.
 
 
 
