@@ -5,9 +5,10 @@
 
 
 
+
 # File Formatting
 
-Files should be created in any spreadsheet software and exported to CSV file format. Files should be formatted as the example table shown below.
+A properly formatted CSV file for the program is easy to make and can be created in many different spreadsheet applications. Files should have four columns, the X value, the X uncertainty, the Y value, and the Y uncertainty, in that order. An example of a properly formatted file is shown below. 
 
 | X Value | X Uncertainty | Y Value | Y Uncertainty |
 |---------|---------------|---------|---------------|
@@ -15,7 +16,9 @@ Files should be created in any spreadsheet software and exported to CSV file for
 | 2       | 0.5           | 2       | 0.5           |
 | 3       | 0.5           | 3       | 0.5           |
 
-If column headers are used (as shown above), the "Header Row" option should be selected.
+Most spreadsheet software should be able to export to a CSV file format. The process will be described here with [Google Sheets](https://www.google.com/sheets/about/), a free and easy to use web-based spreadsheet program. Once the data is properly formatted in Google Sheets, select `File > Download as > Comma-separated values`, and a CSV file should be downloaded to your computer.
+
+If column headers are used (as shown in the data table above), the "Header Row" option should be selected when uploading to the Linear Regression application.
 
 # latex2exp Usage
 
