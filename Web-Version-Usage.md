@@ -20,11 +20,10 @@ Most spreadsheet software should be able to export to a CSV file format. The pro
 
 If column headers are used (as shown in the data table above), the "Header Row" option should be selected when uploading to the Linear Regression application.
 
-# latex2exp Usage
+# Symbol Usage
 
-https://github.com/stefano-meschiari/latex2exp
+This application uses latex2exp for symbol processing (for those with LaTeX experience see the [latex2exp documentation.](https://github.com/stefano-meschiari/latex2exp)). This section will give some examples that are useful for physics. 
 
-latex2exp enables the usage of LaTeX for mathematical typesetting, with the exception being that while LaTeX uses one backslash in commands (`$\alpha$`), latex2exp uses two (`$\\alpha$`). latex2exp supports basic operations (+, -, etc), Greek symbols and their capitals (`$\\omega$`, `$\\Omega$`), and the following list of supported LaTeX commands.
-![Supported LaTeX commands.](https://github.com/stefano-meschiari/latex2exp/blob/master/README_files/figure-markdown_github/unnamed-chunk-12-1.png)
-Here are some examples of using latex2exp.
-![latex2exp examples.](https://github.com/stefano-meschiari/latex2exp/blob/master/README_files/figure-markdown_github/unnamed-chunk-13-1.png)
+Symbols and mathematics should be enclosed in dollar signs `$$`. Basic math is supported, such as `+, -, /`, however, multiplication should be written with a `\times` symbol. For example, one could write `$1 / 2 + 3 \times 4 - 5$`. Both lowercase Greek letters (`$alpha$`) and upper case Greek letters (`$Alpha$`) are supported. Many other mathematical symbols are supported, such as roots `$\sqrt[index]_{radicand}$`, powers `$x^{power}$`, subscripts `$x_{subscript}$`, and symbols such as degrees `$\degree$` or the plus/minus symbol `$\pm$`. For a full list of supported symbols see [here.](https://github.com/stefano-meschiari/latex2exp#supported-latex)
+
+For more information and examples, see the [latex2exp documentation.](https://github.com/stefano-meschiari/latex2exp)
