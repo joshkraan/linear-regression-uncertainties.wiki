@@ -22,6 +22,8 @@ A properly formatted CSV file for the program is easy to make and can be created
 
 Most spreadsheet software should be able to export to a CSV file format. The process will be described here with [Google Sheets](https://www.google.com/sheets/about/), a free and easy to use web-based spreadsheet program. Once the data is properly formatted in Google Sheets, select `File > Download as > Comma-separated values`, and a CSV file should be downloaded to your computer.
 
+![Downloading a CSV file from Github.](https://user-images.githubusercontent.com/16739230/30465793-43eb5dee-998e-11e7-86f0-f9186aea979a.gif)
+
 If column headers are used (as shown in the data table above), the "Header Row" option should be selected when uploading to the Linear Regression application.
 
 # Symbol Usage
